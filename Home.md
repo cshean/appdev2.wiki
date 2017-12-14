@@ -1,0 +1,2 @@
+# App Dev 2 wiki 
+This is my (rather sloppy) program for my Database class. It contains a python file that generates HTML to be inserted into my page while interfacing with a mysql database. The program could use cleaned up, but it works mostly as intended. See the issues under the issues tab
